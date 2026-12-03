@@ -24,6 +24,6 @@ Calendario de turnos para TCAE con la rotación de 20 semanas, los grupos de col
 
 **iPhone:** abre la página de la app en Safari, toca Compartir y luego «Añadir a pantalla de inicio».
 
-**Android:** abre la página en Chrome y toca ⋮ y luego «Añadir a pantalla de inicio» o «Instalar app». También puedes descargar el APK desde [Releases](../../releases).
+**Android:** abre la página en Chrome y toca ⋮ y luego «Añadir a pantalla de inicio» o «Instalar app». También puedes instalar el APK: [descargar Turnos-TCAE-3.27.apk](apk/Turnos-TCAE-3.27.apk).
 
 Al abrirla por primera vez, elige tu número en «Número en la lista». La app lo recuerda.
